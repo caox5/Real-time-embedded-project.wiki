@@ -1,11 +1,11 @@
-# Install and run the Fall Detection:
+# Install and run the Fall Detection
 Make sure you finish the [Installation Guide](https://github.com/caox5/Real-time-embedded-project/wiki/Installation-Guide), if everything works properly, then back to this step!
 
 - Download the Fall detection from the Github 
 
         git clone https://github.com/caox5/Real-time-embedded-project
         cd Real-time-embedded-project
-- You can compile the our project by using following command on RaspberryPi
+- You can compile our project by using the following command on RaspberryPi
         
         mkdir build
         cd build
