@@ -1,4 +1,4 @@
-# Install the Fall Detection:
+# Install and run the Fall Detection:
 Make sure you finish the [Installation Guide](https://github.com/caox5/Real-time-embedded-project/wiki/Installation-Guide), if everything works properly, then back to this step!
 
 - Download the Fall detection from the Github 
