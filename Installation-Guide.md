@@ -1,5 +1,5 @@
-Installation
-Prerequisites: Have the latest Raspbian installed on your Raspberry Pi
+### Installation Guide: 
+Installation Prerequisites: Have the latest Raspbian installed on your Raspberry Pi
  
 Follow the steps to install [OpenCV 4](https://opencv.org/) with Python and C++ support on Raspberry Pi.
 - 1 . Download the already built OpenCV 4 from [article](https://github.com/sol-prog/raspberry-pi-opencv/releases/), there are four versions, choose the proper version for your Pi. <b>I use the full GUI version on an RPi 2 and up</b>. If you are using other versions, make sure you change the file name properly.
