@@ -1,6 +1,11 @@
-### Installation Guide: 
-Installation Prerequisites: Have the latest Raspbian installed on your Raspberry Pi
- 
+### Prerequisites
+Hardware: 
+- Place the camera in a high place (could see the overall of the room)
+
+Installation Prerequisites: 
+- Have the latest Raspbian installed on your Raspberry Pi
+- Based on Debian 10 Buster
+### Installation Guide
 Follow the steps to install [OpenCV 4](https://opencv.org/) with Python and C++ support on Raspberry Pi.
 - 1 . Download the already built OpenCV 4 from [article](https://github.com/sol-prog/raspberry-pi-opencv/releases/), there are four versions, choose the proper version for your Pi. <b>I use the full GUI version on an RPi 2 and up</b>. If you are using other versions, make sure you change the file name properly.
 - 2 . Open the terminal and download it:
