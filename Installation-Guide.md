@@ -52,13 +52,9 @@ Follow the steps to install [OpenCV 4](https://opencv.org/) with Python and C++ 
  ### OpenCV Test
  - (Optional)You can download the code on your Pi to test:
  
-        git clone https://github.com/sol-prog/raspberry-pi-opencv.git
-        cd raspberry-pi-opencv/tests   
+        git clone https://github.com/caox5/Real-time-embedded-project.git
+        cd Real-time-embedded-project/test/  
  - Build and Run C++ test: 
  
-        g++ cli_cpp_test.cpp -o cli_cpp_test `pkg-config --cflags --libs opencv`
-        ./cli_cpp_test
- - If you have dispalys:
- 
-        g++ gui_cpp_test.cpp -o gui_cpp_test `pkg-config --cflags --libs opencv`
-        ./gui_cpp_test
+         g++ video.cpp -o video `pkg-config --cflags --libs opencv`
+        ./video
