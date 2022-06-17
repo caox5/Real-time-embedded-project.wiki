@@ -19,4 +19,3 @@ The more recent moving pixels are seen brighter in the MHI image. To quantity th
 ### Flowchart
 
 <p align="center"><img width="281" alt="Screenshot 2022-04-18 at 14 21 56" src="https://user-images.githubusercontent.com/50026800/163814397-2191315d-84c9-4374-ab4f-5fdba7030ee7.png"></p>
-:
