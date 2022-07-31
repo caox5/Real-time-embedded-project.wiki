@@ -14,7 +14,7 @@ This Youtube video shows how fall detection works from hardware implementation t
 
 <h3>Contribuators : </h3>
 <ul>
-  <li>Ying Li: Hardware connection and do falling test</li>
+  <li>Ying Li: Hardware connection, do falling test and video clip</li>
   <li>DingRui Chen: Doing the message part and testing the main</li>
   <li>JingBen Xu: Transform the concept to programming language, especially for falling detection algorithm </li>
   <li>Xin Cao: Transform the concept to programming language, especially for circling the object</li>
