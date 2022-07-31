@@ -10,8 +10,8 @@ This program is mainly used for elder people to keep them safe, that is because 
 
 <h3>Contribuators:</h3>
 <ul>
-  <li>Ying Li</li>
-  <li>DingRui Chen</li>
-  <li>JingBen Xu</li>
-  <li>Xin Cao</li>
+  <li>Ying Li: Hardware connection and do falling test</li>
+  <li>DingRui Chen: Doing the message part and testing the main</li>
+  <li>JingBen Xu: Transform the concept to programming language, especially for falling detection algorithm </li>
+  <li>Xin Cao: Transform the concept to programming language, especially for circling the object</li>
 </ul>
