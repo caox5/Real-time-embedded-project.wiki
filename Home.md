@@ -8,9 +8,12 @@ Falls in older adults often lead to a decline in physical fitness, which can lea
 This program is mainly used for elder people to keep them safe, that is because most of them are moved slowly and once they fall down, it may hard to get up and even life-threatening. Therefore, in order to make sure their families know they are falling down, developers will send emails to their families after the fall detection. This program is mainly used C++, the algorithm and concept are listed on other pages.
 <br><hr>
 
-<br> This Youtube video shows how fall detection works from hardware implementation to run the output: https://www.youtube.com/watch?v=-Ju0XbX4tBc
+<br> 
+<h3>Video explanation : </h3>
 
-<h3>Contribuators:</h3>
+This Youtube video shows how fall detection works from hardware implementation to run the output: https://www.youtube.com/watch?v=-Ju0XbX4tBc
+
+<h3>Contribuators : </h3>
 <ul>
   <li>Ying Li: Hardware connection and do falling test</li>
   <li>DingRui Chen: Doing the message part and testing the main</li>
